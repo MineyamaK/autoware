@@ -21,6 +21,11 @@ log/
 # rviz Screen Capture
 capture/
 
+# Local measurement data
+rosbag2_*/
+imu_data.csv
+torque_log.csv
+
 # CodeChecker
 .codechecker/
 

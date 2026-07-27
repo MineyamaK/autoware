@@ -18,16 +18,16 @@ repositories:
     version: 1.1.0
   core/autoware_utils:
     type: git
-    url: https://github.com/autowarefoundation/autoware_utils.git
-    version: 1.4.2
+    url: https://github.com/MineyamaK/autoware_utils.git
+    version: 60ee62975d64ac3eac35158087e5d53a5feab797
   core/autoware_lanelet2_extension:
     type: git
     url: https://github.com/autowarefoundation/autoware_lanelet2_extension.git
     version: 0.10.0
   core/autoware_core:
     type: git
-    url: https://github.com/autowarefoundation/autoware_core.git
-    version: 1.5.0
+    url: https://github.com/MineyamaK/autoware_core.git
+    version: 0ba2d68612a3fc8ce9182ecc5b11686ccbaf6f56
   core/autoware_rviz_plugins:
     type: git
     url: https://github.com/autowarefoundation/autoware_rviz_plugins.git
@@ -35,8 +35,8 @@ repositories:
   # universe
   universe/autoware_universe:
     type: git
-    url: https://github.com/autowarefoundation/autoware_universe.git
-    version: 0.48.0
+    url: https://github.com/MineyamaK/autoware_universe.git
+    version: bbd4cae505789c6e4703d31c1cc412b77025b783
   universe/external/tier4_ad_api_adaptor: # TODO(TIER IV): Migrate to AD API and remove this repository entry.
     type: git
     url: https://github.com/tier4/tier4_ad_api_adaptor.git
